@@ -19,6 +19,7 @@ See [`PROJECT_CHARTER.md`](./PROJECT_CHARTER.md) for the full scope, including:
 ## Repository structure
 
 This repo follows the HFCU portfolio convention:
+```
 hfcu-fraud-detection/
 ├── README.md             ← this file
 ├── PROJECT_CHARTER.md    ← scope, methodology, schedule
@@ -30,3 +31,4 @@ hfcu-fraud-detection/
 ├── models/               ← model notes (CAP V)
 ├── deployments/          ← AWS and Azure follow-up sessions
 └── depth-prompts/        ← future-work prompts to revisit this project
+```
